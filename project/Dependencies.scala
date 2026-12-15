@@ -12,7 +12,7 @@ object Dependencies:
     val ciris        = "3.15.2"
     val fs2          = "3.16.0"
     val http4s       = "0.23.39"
-    val otel4sCore   = "1.2.0"
+    val otel4sCore   = "1.3.0"
     val otel4sSdk    = "0.19.5"
     val otel4sHttp4s = "0.20.0"
 
